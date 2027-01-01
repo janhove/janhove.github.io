@@ -19,7 +19,6 @@ and generally asking pesky questions and helping to resolve them.
 The difference between both offers is mainly 
 whether you're looking for an ongoing arrangement that benefits an entire department
 or help with a particular study.
-Details and rates for each are below.
 
 I also offer one- and multi-day
 courses on quantitative methods and data analysis 
@@ -60,20 +59,6 @@ If you're interested,
 get in touch by e-mail at [janvanhove@gmail.com](mailto:janvanhove@gmail.com)
 so that we can work out the details.
 
-::: {.callout-note collapse="true"}
-## Details and rates
-* On-site and therefore available only to institutions not farther 
-than a 90-minute commute by public transport away from Bern.
-* Sessions can be on appointment or one a first come, first serve basis
-and last for roughly 40 minutes.
-* Reference rate for a four-hour block 
-with up to two hours of prep and follow-up: CHF 850.
-* Other durations possible.
-* Bookable as a regular event (e.g., weekly, fortnightly) over a longer
-time frame (at least four months) rather than as a one-off.
-* In English, German, French or Dutch.
-:::
-
 ## Consulting and data analyses {#consulting}
 I'm happy to take on consulting work for researchers who need help with
 their research design, statistical analysis, or data interpretation.
@@ -107,13 +92,3 @@ correctness and accessibility to others in the field.
 
 If you're interested, get in touch by e-mail at [janvanhove@gmail.com](mailto:janvanhove@gmail.com).
 If I think I can help you, we can arrange a short video call to discuss details.
-
-::: {.callout-note collapse="true"}
-## Details and rates
-* Both remote and, if the commute from Bern is feasible, on-site consulting
-are possible.
-* Work can be billed per hour or at a fixed quote.
-* Reference rate per hour: CHF 170.
-* Oral consulting in English, German, French or Dutch;
-written products in English, German or Dutch.
-:::

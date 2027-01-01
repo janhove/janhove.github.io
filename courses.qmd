@@ -21,20 +21,6 @@ If you're looking for individual consulting
 or departmental methods support rather than a structured course,
 check out the [Methods and stats support](support.qmd) page.
 
-::: {.callout-note collapse="true"}
-## Rates
-The reference rates are CHF 800 for a half-day course
-and CHF 1,200 for a full-day course.
-This does not include transport or, 
-where applicable, lodging.
-If a course needs to be tailored substantially 
-to the specific participant
-group or if it needs to be designed from scratch, 
-this may be reflected in the quote.
-But even if this doesn't quite fit your budget, **get in touch anyway**:
-depending on timing and location, we may be able to work something out.
-:::
-
 ## The general linear model
 ::: columns
 ::: {.column width="55%"}
