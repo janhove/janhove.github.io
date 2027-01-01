@@ -1,9 +1,9 @@
-// Shinylive 0.10.12
+// Shinylive 0.11.2
 // Copyright 2026 Posit, PBC
 import {
   __commonJS,
   __toESM
-} from "./chunk-UV7YCL3S.js";
+} from "./chunk-B4LDOJAW.js";
 
 // node_modules/lz-string/libs/lz-string.js
 var require_lz_string = __commonJS({
@@ -3459,6 +3459,8 @@ function Icon({
       style,
       xmlns: "http://www.w3.org/2000/svg",
       viewBox,
+      "aria-hidden": "true",
+      focusable: "false",
       children: svgPath
     }
   );
