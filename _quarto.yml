@@ -11,11 +11,11 @@ project:
 
 website:
   draft-mode: unlinked
-  title: "Jan Vanhove"
+  title: "Jan Vanhove | homepage and blog"
   site-url: https://janhove.github.io
   description: "I blog about research design and statistics, often using examples from research on language learning."
   navbar:
-    right:
+    left:
       - text: About
         href: about.qmd
       - text: Methods and stats support
