@@ -18,10 +18,6 @@ website:
     left:
       - text: About
         href: about.qmd
-      - text: Methods and stats support
-        href: support.qmd
-      - text: Courses
-        href: courses.qmd
       - text: Blog archive
         href: archive.qmd 
       - text: Teaching resources
@@ -30,6 +26,12 @@ website:
         href: publications.qmd
       - icon: rss
         href: archive.xml
+    right:
+      - text: Research services
+        icon: box-arrow-up-right
+        href: /services
+
+        
 format:
   html:
     theme: yeti

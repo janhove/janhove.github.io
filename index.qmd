@@ -16,9 +16,9 @@ with a focus on quantitative research methods.
 
 I [blog](archive.qmd) about research design and statistics,
 often using examples from language-learning research.
-I also offer statistical [consulting](support.qmd)
-and methods [support](support.qmd)
-as well as [courses](courses.qmd) on quantitative methodology, research design,
-and data analysis.
+I also offer independent research assessments, 
+methodological and statistical support as well as
+courses on quantitative methodology, research design,
+and data analysis; see my [research services](/services/) page.
 
 # Latest blog posts
