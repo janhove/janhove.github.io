@@ -13,9 +13,6 @@ about:
     - icon: bluesky
       text: Bluesky
       href: https://bsky.app/profile/janhove.bsky.social
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/janhove86
 ---
 
 I've studied linguistics (Ph.D. 2014), 
