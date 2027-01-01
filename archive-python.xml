@@ -5,11 +5,11 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Jan Vanhove</title>
+<title>Jan Vanhove | homepage and blog</title>
 <link>https://janhove.github.io/archive.html#category=Python</link>
 <atom:link href="https://janhove.github.io/archive-python.xml" rel="self" type="application/rss+xml"/>
 <description>I blog about research design and statistics, often using examples from research on language learning.</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Fri, 01 Jan 2027 12:40:49 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:18:15 GMT</lastBuildDate>
 </channel>
 </rss>
